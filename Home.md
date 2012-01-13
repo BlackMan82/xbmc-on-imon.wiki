@@ -2,7 +2,7 @@ Welcome to the xbmc-on-imon wiki!
 
 This project makes use of the iMON Display API from Soundgraph which allows to write 3rd party applications to show information on Soundgraph's VFDs and LCDs. Using XBMC's JSON RPC API information about the currently playing file is displayed.
 
-The binaries ready to be downloaded are still in beta version. 
+The binaries ready to be downloaded at the [download area](http://github.com/BlackMan82/xbmc-on-imon/downloads) are still in beta version. 
 
 The necessary libraries in the repository (taken from projects [xbmc-jsonrpc-sharp](http://github.com/BlackMan82/xbmc-jsonrpc-sharp) and [imonapi-sharp](http://github.com/BlackMan82/imonapi-sharp)) may not always be the most up to date.
 
