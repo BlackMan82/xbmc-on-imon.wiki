@@ -4,6 +4,6 @@ This project makes use of the iMON Display API from Soundgraph which allows to w
 
 The binaries ready to be downloaded at the [download area](http://github.com/BlackMan82/xbmc-on-imon/downloads) are still in beta version. 
 
-The necessary libraries in the repository (taken from projects [xbmc-jsonrpc-sharp](http://github.com/BlackMan82/xbmc-jsonrpc-sharp) and [imonapi-sharp](http://github.com/BlackMan82/imonapi-sharp)) may not always be the most up to date.
+The necessary libraries in the repository (taken from projects [xbmc-jsonrpc-sharp](http://github.com/BlackMan82/xbmc-jsonrpc-sharp) and [imonapi-sharp](http://github.com/BlackMan82/imonapi-sharp)) may not always be the most up to date. However, if any significant modifications are made there, it is also updated within this project.
 
 Please, feel free to create new issue at [Issues page](http://github.com/BlackMan82/xbmc-on-imon/issues) when a bug is found or new feature is requested (check if the bug or the request has not been added already). If you are not registered or do not want to sign up at [github](http://github.com), you can leave a message at [XBMC forum](http://forum.xbmc.org/showthread.php?p=987716).
