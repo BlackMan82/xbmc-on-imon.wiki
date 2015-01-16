@@ -1,4 +1,4 @@
-** DISCONTINUED **
+**DISCONTINUED**
 
 Welcome to the xbmc-on-imon wiki!
 
